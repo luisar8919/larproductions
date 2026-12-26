@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Términos y Condiciones — LAR Productions</title>
+<meta name="description" content="Términos y Condiciones de Servicio de LAR Productions y de la app VideoGame Master Quiz: reglas de uso, propiedad intelectual, anuncios y limitación de responsabilidad.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-logo">LAR<span>_</span>PRODUCTIONS</a>
+    <div class="nav-links">
+      <a href="index.html#juegos">Juegos</a>
+      <a href="index.html#estudio">Estudio</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding-bottom:24px;">
+  <div class="wrap">
+    <p class="eyebrow">Legal</p>
+    <h1 style="font-size:clamp(1.3rem,4vw,2rem);">Términos y<br><span>Condiciones</span></h1>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap prose">
+    <p class="updated">Última actualización: 26 de diciembre de 2026</p>
+
+    <p>Estos Términos y Condiciones ("Términos") regulan el acceso y uso de las aplicaciones y juegos publicados por LAR Productions, incluyendo <strong>VideoGame Master Quiz</strong> (identificador de paquete: <code>com.LuisAlvarez.VideoGameQuizMaster</code>), operados por Luis Alonso Álvarez Rivera E.I.R.L. (RUC: 20616027376), en adelante "nosotros".</p>
+    <p>Al descargar, instalar o utilizar la aplicación, aceptas quedar sujeto a estos Términos y a nuestra <a href="privacidad.html">Política de Privacidad</a>. Si no estás de acuerdo con alguna parte, por favor no utilices la aplicación.</p>
+
+    <h2>1. Licencia de uso</h2>
+    <p>Te otorgamos una licencia personal, limitada, no exclusiva, intransferible y revocable para descargar, instalar y utilizar el juego en dispositivos Android compatibles, únicamente para tu uso personal y no comercial, de acuerdo con estos Términos y las políticas de Google Play.</p>
+
+    <h2>2. Conducta del usuario y prohibiciones</h2>
+    <p>Al utilizar la aplicación, te comprometes a no:</p>
+    <ul>
+      <li>Copiar, modificar, distribuir, vender o alquilar ninguna parte del juego o su contenido.</li>
+      <li>Realizar ingeniería inversa, descompilar o intentar extraer el código fuente de la aplicación, salvo en la medida permitida expresamente por la ley.</li>
+      <li>Utilizar trampas, bots, software de automatización, modificaciones (<em>mods</em>) no autorizadas o aprovechar errores (<em>bugs</em>) para alterar tu progreso, vidas, logros o puntuaciones en las tablas de clasificación.</li>
+      <li>Interferir con el funcionamiento normal de los anuncios, de Google Play Games Services o de la seguridad de la app.</li>
+    </ul>
+
+    <h2>3. Progreso, elementos virtuales y cuentas</h2>
+    <p>El juego puede incluir elementos virtuales como vidas, logros, bestiario, niveles o recompensas obtenidas al jugar o al ver anuncios. Estos elementos <strong>no tienen valor monetario real</strong>, no son canjeables por dinero ni pueden transferirse o venderse a terceros.</p>
+    <p>Tu progreso se guarda de forma local en tu dispositivo y, opcionalmente, en tu cuenta de Google Play Games. No garantizamos la preservación indefinida de los datos guardados localmente si desinstalas la app, borras su almacenamiento o cambias de dispositivo sin haber sincronizado con Google Play Games.</p>
+
+    <h2>4. Publicidad y servicios de terceros</h2>
+    <p>La aplicación es gratuita y se financia mediante anuncios mostrados a través de <strong>Google AdMob</strong> (incluyendo anuncios recompensados opcionales para obtener beneficios dentro del juego). El acceso a ciertas funciones —como el inicio de sesión, los logros y el guardado en la nube— requiere el uso de <strong>Google Play Games Services</strong>.</p>
+    <p>Al utilizar estos servicios, también quedas sujeto a los términos y políticas de Google. No nos hacemos responsables por el contenido de los anuncios de terceros ni por interrupciones en los servicios proporcionados por Google.</p>
+
+    <h2>5. Propiedad intelectual</h2>
+    <p>Todos los derechos de propiedad intelectual sobre la aplicación —incluyendo su código fuente, diseño, gráficos, ilustraciones, personajes, interfaz, textos, preguntas de trivia y marca <strong>LAR Productions</strong>— son propiedad exclusiva de Luis Alonso Álvarez Rivera E.I.R.L. o de sus respectivos licenciantes.</p>
+    <p>Las referencias, nombres o preguntas relacionadas con videojuegos, personajes o marcas de terceros dentro de <strong>VideoGame Master Quiz</strong> se utilizan exclusivamente con fines informativos, educativos y de entretenimiento en formato de trivia. Dichas marcas pertenecen a sus respectivos propietarios y no implican afiliación, patrocinio ni respaldo oficial por parte de estos.</p>
+
+    <h2>6. Disponibilidad y actualizaciones</h2>
+    <p>Podemos actualizar, modificar, suspender o descontinuar temporal o permanentemente la aplicación o cualquiera de sus funciones (como preguntas, eventos o recompensas) en cualquier momento y sin previo aviso. Es posible que debas instalar actualizaciones desde Google Play para seguir utilizando el juego correctamente.</p>
+
+    <h2>7. Limitación de responsabilidad y garantías</h2>
+    <p>La aplicación se proporciona "tal cual" (<em>as is</em>) y "según disponibilidad", sin garantías de ningún tipo, ya sean expresas o implícitas, incluyendo garantías de funcionamiento ininterrumpido, ausencia de errores o compatibilidad con todos los dispositivos.</p>
+    <p>En la máxima medida permitida por la ley aplicable, Luis Alonso Álvarez Rivera E.I.R.L. no será responsable por daños directos, indirectos, incidentales o consecuentes (como pérdida de progreso o datos del dispositivo) derivados del uso o la imposibilidad de uso de la aplicación.</p>
+
+    <h2>8. Terminación</h2>
+    <p>Podemos restringir o suspender tu acceso a las funciones de la aplicación si detectamos un incumplimiento de estos Términos (por ejemplo, manipulación de datos o fraude publicitario). Puedes dejar de utilizar el servicio en cualquier momento desinstalando la aplicación.</p>
+
+    <h2>9. Legislación aplicable y jurisdicción</h2>
+    <p>Estos Términos se rigen por las leyes de la República del Perú. Cualquier controversia relacionada con el uso de la aplicación será sometida a la jurisdicción de los tribunales competentes de Lima, Perú, sin perjuicio de las normas obligatorias de protección al consumidor que puedan aplicarse en tu país de residencia.</p>
+
+    <h2>10. Cambios a estos términos</h2>
+    <p>Podemos actualizar estos Términos ocasionalmente. Publicaremos la versión más reciente en esta misma página con su fecha de última actualización. El uso continuado de la aplicación tras la publicación de cambios implica tu aceptación de los mismos.</p>
+
+    <h2>11. Contacto</h2>
+    <p>Si tienes preguntas sobre estos Términos y Condiciones, escríbenos a <a href="mailto:lalvarezr@arprocessperu.com">lalvarezr@arprocessperu.com</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> LAR Productions</span>
+    <span><a href="index.html">Volver al inicio</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
